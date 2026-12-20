@@ -1,0 +1,62 @@
+department,total_tenders,total_bids,benford_chi_square,benford_flagged,max_abs_bid_z_score,single_bidder_count,single_bidder_rate_pct,repeat_winner_hhi,top_vendor,top_vendor_share_pct
+BROMFORD FLAGSHIP LIVEWEST LIMITED,1,1,2.3219,False,0.24,0,0.0,10000.0,NOVUS PROPERTY SOLUTIONS LIMITED,100.0
+Bath and North East Somerset Council,1,1,11.6293,False,0.352,0,0.0,10000.0,Lookers Ltd,100.0
+Cheshire west and Chester Borough Council,1,1,7.0039,False,1.922,0,0.0,10000.0,M&Y Maintenance and Construction Ltd,100.0
+City of Doncaster Council,1,1,11.6293,False,0.183,1,100.0,10000.0,ARDEN WINCH & CO LTD,100.0
+Construction Industry Training Board,1,1,2.3219,False,0.553,0,0.0,10000.0,WILLMOTT DIXON CONSTRUCTION LIMITED,100.0
+Cumberland Council,1,1,20.8543,False,0.706,1,100.0,10000.0,Bloom Procurement Services Ltd,100.0
+Defra,1,1,4.6789,False,0.627,0,0.0,10000.0,JT Mackley & Co. Ltd,100.0
+ESSEX COUNTY COUNCIL,1,1,13.9372,False,5.752,0,0.0,10000.0,Big Wave PR Limited,100.0
+East Sussex County Council,1,1,4.6789,False,0.235,0,0.0,10000.0,Waterman Aspen Ltd,100.0
+Gloucestershire Health and Care NHS Foundation Trust,1,1,2.3219,False,0.151,0,0.0,10000.0,Constellia Public Ltd,100.0
+Guy's and St Thomas' NHS Foundation Trust,2,2,9.4741,False,0.215,0,0.0,5061.73,BURO HAPPOLD LIMITED,55.56
+Harper Adams University,1,1,9.3189,False,0.843,0,0.0,10000.0,Brindley Asphalt Limited,100.0
+India - DRINKING WATER,1,1,4.6789,False,0.865,0,0.0,10000.0,M/S PRAMOD NAUTIYAL,100.0
+India - PWD (HP),1,1,13.9372,False,0.849,0,0.0,10000.0,BT CONSTRUCTION COMPANY,100.0
+Innovate UK,14,14,32.507,False,0.253,0,0.0,714.29,Charles Simpson,7.14
+Kirklees Council,1,1,18.5494,False,0.803,0,0.0,10000.0,J Paxman Landscapes Ltd,100.0
+NCG,1,1,2.3219,False,0.066,0,0.0,10000.0,Turner & Townsend Project Management Limited,100.0
+NHS England,1,1,2.3219,False,0.124,0,0.0,10000.0,MDSAS LTD,100.0
+NHS PROPERTY SERVICES LIMITED,1,1,2.3219,False,0.994,0,0.0,10000.0,Darwin Group Limited,100.0
+NHS SHARED BUSINESS SERVICES LIMITED,1,1,7.0039,False,0.225,0,0.0,10000.0,Internet Investigation Solutions Ltd,100.0
+Nottinghamshire County Council,1,1,2.3219,False,0.274,1,100.0,10000.0,Epaton,100.0
+Nuclear Restoration Services Limited (Dounreay),1,1,2.3219,False,0.13,0,0.0,10000.0,Mott MacDonald Ltd,100.0
+Paradigm Trust,1,1,4.6789,False,0.129,0,0.0,10000.0,SAMpeople,100.0
+Post Office,1,1,16.2438,False,0.18,0,0.0,10000.0,CORPORATE ARCHITECTURE LIMITED,100.0
+SOCIAL WORK ENGLAND,1,1,20.8543,False,0.161,0,0.0,10000.0,Sme Hci Ltd,100.0
+Suffolk County Council Passenger Transport,5,5,3.716,False,0.223,0,0.0,3510.88,Fast Cabs Ipswich LTD,48.03
+THE GREATER MANCHESTER COMBINED AUTHORITY,1,1,2.3219,False,0.085,0,0.0,10000.0,People Asset Management Limited,100.0
+UK SHARED BUSINESS SERVICES LIMITED,2,2,15.2418,False,0.199,0,0.0,5259.41,Reed Specialist Recrutiment,61.39
+WESTWORKS PROCUREMENT LIMITED,1,1,9.3189,False,0.442,0,0.0,10000.0,Hartley Services Group Ltd,100.0
+West Hertfordshire Teaching Hospitals NHS Trust,1,1,4.6789,False,0.013,0,0.0,10000.0,THE DOT CONSULTING COLLECTIVE LIMITED,100.0
+West Midlands Fire Service,1,1,4.6789,False,0.377,1,100.0,10000.0,WEBFLEET SOLUTIONS SALES B.V.,100.0
+West Suffolk NHS Foundation Trust,1,1,7.0039,False,0.224,0,0.0,10000.0,NETCALL TECHNOLOGY LIMITED,100.0
+World Bank - Bangladesh,3,3,14.2435,False,0.722,0,0.0,5321.51,M/S. AL-MAMUN ENTERPRISE LTD,62.68
+World Bank - Burkina Faso,2,2,7.1541,False,0.552,1,50.0,7200.0,SCOOPS PSFBK,83.17
+World Bank - Burundi,1,1,4.6789,False,0.755,1,100.0,10000.0,GROUPEMENT SHER & ARTELIA,100.0
+World Bank - Cambodia,1,1,4.6789,False,0.363,0,0.0,10000.0,"CG SUSTAINABLE CO., LTD",100.0
+World Bank - Central African Republic,1,1,7.0039,False,0.797,1,100.0,10000.0,BOFFAN LOUIS DIEU DONNE,100.0
+"World Bank - Congo, Democratic Republic of",2,2,4.6439,False,0.48,0,0.0,10000.0,TRABAGEC SARL,100.0
+World Bank - Cote d'Ivoire,1,1,9.3189,False,0.0,1,100.0,10000.0,GOLD SECURITY SERVICES INTERNATIONAL,100.0
+World Bank - Djibouti,2,2,4.8204,False,0.977,1,50.0,6904.06,CHIWARA PROJECT SRL,80.86
+World Bank - Eastern and Southern Africa,3,3,4.8689,False,0.399,0,0.0,5320.18,WEMA HULEGEB MESRETAW UNION,68.18
+World Bank - El Salvador,1,1,4.6789,False,0.851,1,100.0,10000.0,SLOTT CONSULTING SL,100.0
+World Bank - Ethiopia,4,4,6.2052,False,0.395,0,0.0,7033.62,AB GENERAL TRADING,82.82
+World Bank - Kenya,1,1,2.3219,False,1.154,1,100.0,10000.0,MONENCO IRAN CONSULTING ENGINEERS,100.0
+World Bank - Malawi,1,1,4.6789,False,0.063,0,0.0,10000.0,LEWIZ FULLBOARD INVESTMENT,100.0
+World Bank - Moldova,2,2,2.5004,False,0.388,0,0.0,7282.22,SLOVAK INSTITUTE OF METROLOGY,83.78
+World Bank - Mozambique,1,1,4.6789,False,0.16,0,0.0,10000.0,SOGECOA MOAMBIQUE,100.0
+World Bank - Niger,1,1,2.3219,False,0.967,0,0.0,10000.0,TABOUS PRODUCTION,100.0
+World Bank - Nigeria,2,2,37.0988,False,1.891,0,0.0,5000.05,REAL SMART TECH NIGERIA,50.16
+World Bank - Pakistan,1,1,4.6789,False,0.169,0,0.0,10000.0,PREMIER SYSTEMS PVT LTD,100.0
+World Bank - Philippines,1,1,2.3219,False,0.362,0,0.0,10000.0,GACT ENTERPRISES,100.0
+World Bank - Rwanda,4,4,11.3572,False,0.439,0,0.0,10000.0,KARAME RWANDA LTD,100.0
+World Bank - Senegal,1,1,20.8543,False,0.396,0,0.0,10000.0,DELTA SOLUTION INFORMATIQUE,100.0
+World Bank - Sri Lanka,1,1,7.0039,False,0.868,0,0.0,10000.0,PRASANNA BUILDERS,100.0
+World Bank - Turkiye,1,1,2.3219,False,2.577,0,0.0,10000.0,ENDSTRIYEL ELEKTRIK ELEKTRONIK SAN. VE TIC. A.S,100.0
+World Bank - Uganda,2,2,4.6439,False,2.373,0,0.0,9881.66,HERSUN CONSULTS (U) LTD,99.4
+World Bank - Uzbekistan,2,2,5.9756,False,0.75,0,0.0,6430.15,BAXIT QURILIS MCHJ,76.74
+World Bank - Vanuatu,1,1,2.3219,False,1.05,1,100.0,10000.0,AJC CHARTERED ACCOUNTANT,100.0
+World Bank - Western and Central Africa,4,4,11.9348,False,4.117,2,50.0,7623.3,CREC,86.98
+World Bank - Zambia,1,1,4.6789,False,0.401,0,0.0,10000.0,EMARALD BLISS GOODS AND SERVICES,100.0
+YORKSHIRE AMBULANCE SERVICE NHS TRUST,1,1,2.3219,False,0.39,0,0.0,10000.0,HeroQuip Limited,100.0
